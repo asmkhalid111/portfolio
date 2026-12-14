@@ -4,7 +4,7 @@
 
 [Visit the live portfolio](https://asm-khalid.vercel.app/) · [Browse the source](https://github.com/asmkhalid111/portfolio) · [Explore my GitHub](https://github.com/asmkhalid111) · [Connect on LinkedIn](https://www.linkedin.com/in/asmkhalid101/)
 
-![BornoMala project preview](public/project-previews/bornomala.webp)
+![Portfolio homepage showing the introduction and featured project showcase](docs/media/portfolio-homepage.jpg)
 
 ## What this project does
 
